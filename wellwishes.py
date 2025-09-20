@@ -1,0 +1,10 @@
+def well_wishes(name):  
+    print("hi",name)
+    print("How are you!")
+names = str(input("Enter your name: ")) 
+well_wishes(names)
+well_wishes(names)
+well_wishes(names)
+well_wishes(names)
+well_wishes(names)
+well_wishes(names)
